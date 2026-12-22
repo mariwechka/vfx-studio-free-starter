@@ -12,7 +12,7 @@ A small, ready-to-run Godot 4.8 sample project containing three transparent, ani
 
 ## Try it
 
-1. Download **[VFX-Studio-Free-Godot-Project.zip](VFX-Studio-Free-Godot-Project.zip)** and extract it.
+1. Download **[VFX-Studio-Free-Godot-Project.zip](https://github.com/mariwechka/vfx-studio-free-starter/releases/download/v1.0.0/VFX-Studio-Free-Godot-Project.zip)** and extract it.
 2. Import `project.godot` using the Godot 4.8 Project Manager, open the project and press F6/F5 to preview the showcase scene.
 3. To use an effect in another project, copy `addons/vfx_studio_free` into your project's root. Create an AnimatedSprite2D, assign one of the included .tres files to its SpriteFrames property, and enable autoplay for the default animation (or call play()).
 
