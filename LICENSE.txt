@@ -1,0 +1,11 @@
+VFX Studio Free Asset License
+Copyright 2026 VFX Studio / Maryam Abdurahmanova.
+
+This free starter pack may be used, modified and integrated in personal
+and commercial games, applications and client projects at no charge.
+Copies obtained lawfully via the Godot Asset Store are also subject to the
+platform's terms, including the license granted to users there.
+
+No guarantee of fitness for a specific engine, platform or purpose.
+Test before use. AI-assisted code; independently rendered procedural art.
+Only the three free effects are included. No paid editor or paid packs are provided.
