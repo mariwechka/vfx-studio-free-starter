@@ -18,7 +18,7 @@ A small, ready-to-run Godot 4.8 sample project containing three transparent, ani
 
 ## Customize and export
 
-[Open the free browser editor](https://vfx.mariwechka.org/editor.html) to modify the three included recipes. No account or AI credits required. The optional [VFX Studio Pro](https://vfx.mariwechka.org/) edition includes 50 editable procedural effects and ready-made game packs, sold as a one-time purchase. The paid editor and packs are not included here.
+[Open the free browser editor](https://vfx.mariwechka.org/editor.html) to modify the three included recipes. No account or paid credits required. The optional [VFX Studio Pro](https://vfx.mariwechka.org/) edition includes 50 editable procedural effects and ready-made game packs, sold as a one-time purchase. The paid editor and packs are not included here.
 
 ## License and provenance
 
