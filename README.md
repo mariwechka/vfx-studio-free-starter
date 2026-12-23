@@ -28,3 +28,14 @@ The three free effects can be used in personal and commercial projects under the
 ## Explore the full effect library
 
 [Browse and play all 50 animations](https://vfx.mariwechka.org/library.html) before choosing Pro. Filter by category, loop or one-shot, and free or Pro edition. The previews are rendered from real exports; the three free recipes remain fully editable without purchase.
+
+
+## Free sprite sheet quality check
+
+Before importing an atlas, open the [Sprite Sheet Audit](https://vfx.mariwechka.org/sprite-audit.html). It works locally with your own PNG and supports a configurable grid and frame count.
+
+- Check frame dimensions and visible bounds.
+- Spot empty frames and content touching the edge of a frame.
+- Estimate uncompressed RGBA texture memory and download a JSON report.
+
+The portal sample (512 × 512, 4 × 4 grid) reports sixteen 128 × 128 frames, 1 MiB base texture memory and no boundary-contact warnings. Actual runtime FPS and texture compression depend on your engine and device.
