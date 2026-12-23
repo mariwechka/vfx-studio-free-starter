@@ -23,3 +23,8 @@ A small, ready-to-run Godot 4.8 sample project containing three transparent, ani
 ## License and provenance
 
 The three free effects can be used in personal and commercial projects under the included [free asset license](LICENSE.txt). The effects are rendered by procedural algorithms; code and packaging were created with AI assistance. The animated preview above uses the actual exported sprite frames.
+
+
+## Explore the full effect library
+
+[Browse and play all 50 animations](https://vfx.mariwechka.org/library.html) before choosing Pro. Filter by category, loop or one-shot, and free or Pro edition. The previews are rendered from real exports; the three free recipes remain fully editable without purchase.
